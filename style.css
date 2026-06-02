@@ -1,0 +1,84 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+
+}
+
+button{
+    /* From https://css.glass */
+    cursor: pointer;
+    background-color: #2A4747;
+    color: blanchedalmond;
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 20px;
+    padding: 1rem;
+    border-radius: 2rem;
+}
+
+h1{
+    background-color: blanchedalmond;
+    text-align: center;
+    color: #2A4747;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+
+.choice{
+    height: 200px;
+    width: 200px;
+    border-radius: 100%;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.choice:hover{
+    cursor: pointer;
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(0,0,0,0.25);
+}
+
+.choice:active{
+    transform: scale(0.95);
+}
+
+img{
+    border-radius: 5rem;
+    height:150px;
+    width: 150px;
+    object-fit: cover;
+}
+
+.choices{
+    margin-top: 30px;
+   display:flex;
+   justify-content: center;
+   align-items: center;
+   gap: 3rem;
+}
+
+.score-board{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    font-size: 30px;
+}
+
+#msg{
+    
+    background-color: #2A4747;
+    color: blanchedalmond;
+    display: inline-block;
+    margin-top: 40px;
+    font-size: 20px;
+    padding: 1rem;
+    border-radius: 2rem;
+
+}
